@@ -1,0 +1,127 @@
+<!-- =============================================
+FILE: portfolio.html
+============================================= -->
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio Personal — Project Detail</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Inter, Arial;
+        background: #0f1113;
+        color: #fff;
+      }
+      header {
+        padding: 20px;
+        background: #0e0e0f;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .hero {
+        padding: 60px 20px;
+        text-align: center;
+      }
+      .container {
+        max-width: 1000px;
+        margin: 20px auto;
+        padding: 0 20px;
+      }
+      .bio {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+      }
+      .avatar {
+        width: 120px;
+        height: 120px;
+        border-radius: 18px;
+        background: linear-gradient(135deg, #7c3aed, #06b6d4);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+      }
+      .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 12px;
+      }
+      .skill {
+        background: #141414;
+        padding: 8px 10px;
+        border-radius: 8px;
+      }
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 14px;
+        margin-top: 18px;
+      }
+      .proj {
+        background: #161616;
+        padding: 14px;
+        border-radius: 10px;
+      }
+      footer {
+        text-align: center;
+        padding: 40px;
+        color: #888;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div><strong>Personal Portfolio</strong></div>
+      <div><a href="index.html">← Kembali</a></div>
+    </header>
+
+    <section class="hero">
+      <h2>Komang Adi Widiarta Saputra</h2>
+      <p style="color: #bbb">
+        Web Developer • UI/UX • Problem Solver — Saya membangun produk yang
+        fokus pada pengguna.
+      </p>
+    </section>
+
+    <div class="container">
+      <div class="card bio">
+        <div class="avatar">KS</div>
+        <div>
+          <h3 style="margin: 0">Tentang Saya</h3>
+          <p style="color: #ccc; margin-top: 6px">
+            Saya berpengalaman dalam membangun aplikasi web, desain interface,
+            dan integrasi sistem. Senang bekerja dalam tim dan mengutamakan
+            kualitas kode.
+          </p>
+          <div class="skills">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">React</div>
+            <div class="skill">Node.js</div>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="margin-top: 20px">Project Lainnya</h3>
+      <div class="projects">
+        <div class="proj">
+          Dashboard Analitik — <a href="dashboard.html">lihat</a>
+        </div>
+        <div class="proj">
+          E-Commerce UI — <a href="ecommerce.html">lihat</a>
+        </div>
+        <div class="proj">
+          Task Manager — <a href="taskmanager.html">lihat</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>© 2025 Komang Adi Widiarta Saputra</footer>
+  </body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Analitik — Project Detail</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0e0e0e;
+        color: #fff;
+        line-height: 1.6;
+      }
+      header {
+        padding: 25px;
+        background: #111;
+        border-bottom: 1px solid #333;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
+      header h1 {
+        margin: 0;
+        font-size: 24px;
+      }
+      header a {
+        color: #0af;
+        text-decoration: none;
+        font-size: 16px;
+      }
+      .hero {
+        padding: 70px 40px;
+        background: linear-gradient(135deg, #141414, #1f1f1f);
+        text-align: center;
+      }
+      .hero h2 {
+        font-size: 42px;
+        margin-bottom: 10px;
+      }
+      .hero p {
+        font-size: 18px;
+        color: #ccc;
+      }
+      .section {
+        padding: 60px 40px;
+        max-width: 1000px;
+        margin: auto;
+      }
+      .box {
+        background: #1c1c1c;
+        padding: 25px;
+        border-radius: 12px;
+        margin-bottom: 25px;
+      }
+      h3 {
+        margin-top: 0;
+        font-size: 26px;
+        border-left: 4px solid #0af;
+        padding-left: 12px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+      .grid .item {
+        background: #222;
+        padding: 20px;
+        border-radius: 12px;
+        text-align: center;
+      }
+      .grid .item h4 {
+        margin: 10px 0;
+      }
+      footer {
+        text-align: center;
+        padding: 40px;
+        color: #777;
+        margin-top: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="index.html"><h1 style="color: white">Dashboard Analitik</h1></a>
+    </header>
+
+    <section class="hero">
+      <h2>Project Dashboard Realtime</h2>
+      <p>
+        Sistem visualisasi data modern untuk monitoring aktivitas secara
+        langsung.
+      </p>
+    </section>
+
+    <section class="section">
+      <h3>📌 Deskripsi Project</h3>
+      <div class="box">
+        <p>
+          Dashboard ini dibuat untuk menampilkan data secara realtime
+          menggunakan API. Fokus utama adalah memberikan tampilan analitik yang
+          modern, responsif, dan mudah dipahami.
+        </p>
+      </div>
+
+      <h3>🎯 Tujuan</h3>
+      <div class="box">
+        <ul>
+          <li>
+            Menyediakan tampilan analisis data dalam bentuk grafik dan angka
+            penting.
+          </li>
+          <li>Memudahkan pengguna mengetahui kondisi dan tren secara cepat.</li>
+          <li>Memberikan interface yang bersih dan mudah digunakan.</li>
+        </ul>
+      </div>
+
+      <h3>🔧 Teknologi yang Digunakan</h3>
+      <div class="grid">
+        <div class="item">
+          <h4>HTML5</h4>
+          <p>Struktur halaman.</p>
+        </div>
+        <div class="item">
+          <h4>CSS3</h4>
+          <p>Desain modern dan responsif.</p>
+        </div>
+        <div class="item">
+          <h4>JavaScript</h4>
+          <p>Interaksi & dynamic UI.</p>
+        </div>
+        <div class="item">
+          <h4>Chart.js</h4>
+          <p>Visualisasi grafik.</p>
+        </div>
+        <div class="item">
+          <h4>API JSON</h4>
+          <p>Sumber data realtime.</p>
+        </div>
+      </div>
+
+      <h3>📊 Contoh Tampilan Grafik</h3>
+      <div
+        class="box"
+        style="text-align: center; padding: 40px; font-size: 20px"
+      >
+        (Area grafik — bisa dihubungkan ke Chart.js nanti)
+      </div>
+
+      <h3>📁 Fitur Utama</h3>
+      <div class="box">
+        <ul>
+          <li>Menampilkan data pengunjung harian.</li>
+          <li>Grafik penjualan bulanan.</li>
+          <li>Tabel aktivitas terbaru.</li>
+          <li>Realtime update menggunakan fetch API.</li>
+        </ul>
+      </div>
+
+      <h3>📷 Preview Project</h3>
+      <div class="box" style="text-align: center">
+        <img
+          src="dashboard-preview.png"
+          alt="Dashboard Preview"
+          style="width: 100%; max-width: 700px; border-radius: 12px"
+        />
+      </div>
+    </section>
+
+    <footer>© 2025 Arta Portfolio — Project Dashboard Detail</footer>
+  </body>
+</html>

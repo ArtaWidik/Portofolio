@@ -1,0 +1,119 @@
+<!-- =============================================
+FILE: prototype.html
+============================================= -->
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mobile Prototype — Project Detail</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial;
+        background: #0d0d0d;
+        color: #fff;
+      }
+      header {
+        padding: 18px;
+        background: #111;
+        display: flex;
+        justify-content: space-between;
+      }
+      .hero {
+        padding: 40px 20px;
+        text-align: center;
+      }
+      .mockup {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding-bottom: 40px;
+      }
+      .phone {
+        width: 220px;
+        height: 440px;
+        border-radius: 28px;
+        background: #0b0b0b;
+        padding: 14px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+        display: flex;
+        flex-direction: column;
+      }
+      .screen {
+        background: #0f1113;
+        border-radius: 12px;
+        flex: 1;
+        padding: 12px;
+        overflow: auto;
+      }
+      .btn {
+        display: inline-block;
+        padding: 8px 12px;
+        border-radius: 8px;
+        background: linear-gradient(90deg, #7c3aed, #06b6d4);
+        color: #051024;
+        font-weight: 700;
+      }
+      footer {
+        text-align: center;
+        padding: 40px;
+        color: #888;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div><strong>Mobile Prototype</strong></div>
+      <div><a href="index.html">← Kembali</a></div>
+    </header>
+
+    <section class="hero">
+      <h2>Prototype Mobile — Interaktif</h2>
+      <p style="color: #bbb">
+        Mockup layar dan navigasi untuk aplikasi mobile, cocok untuk user
+        testing dan iterasi.
+      </p>
+    </section>
+
+    <div class="mockup">
+      <div class="phone">
+        <div style="text-align: center; font-weight: 700">App</div>
+        <div class="screen">
+          <h4 style="margin: 8px 0">Beranda</h4>
+          <p style="color: #aaa">
+            Ringkasan aktivitas, notifikasi, dan akses cepat.
+          </p>
+          <div style="margin-top: 12px">
+            <span class="btn">Aksi Cepat</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="phone">
+        <div style="text-align: center; font-weight: 700">App</div>
+        <div class="screen">
+          <h4 style="margin: 8px 0">Profil</h4>
+          <p style="color: #aaa">Informasi pengguna dan pengaturan.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="max-width: 900px; margin: 0 auto; padding: 0 20px">
+      <div
+        class="card"
+        style="background: #161616; padding: 20px; border-radius: 12px"
+      >
+        <h3>Fitur Prototype</h3>
+        <ul>
+          <li>Flow onboarding</li>
+          <li>Layout responsif mobile</li>
+          <li>Micro interactions untuk feedback</li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>© 2025 Mobile Prototype — Arta Portfolio</footer>
+  </body>
+</html>

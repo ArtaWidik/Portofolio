@@ -1,0 +1,122 @@
+<!-- =============================================
+FILE: taskmanager.html
+============================================= -->
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Task Manager — Project Detail</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial;
+        background: #0d0d0d;
+        color: #fff;
+      }
+      header {
+        padding: 18px;
+        background: #111;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .hero {
+        padding: 50px 20px;
+        text-align: center;
+      }
+      .container {
+        max-width: 1000px;
+        margin: 20px auto;
+        padding: 0 20px;
+      }
+      .board {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+      }
+      .col {
+        background: #161616;
+        padding: 12px;
+        border-radius: 10px;
+      }
+      .task {
+        background: #1b1b1b;
+        padding: 10px;
+        margin-bottom: 10px;
+        border-radius: 8px;
+      }
+      .add {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+      input,
+      button,
+      textarea {
+        padding: 8px;
+        border-radius: 8px;
+        border: 1px solid #222;
+        background: #0f0f10;
+        color: #fff;
+      }
+      .btn-primary {
+        background: linear-gradient(90deg, #7c3aed, #06b6d4);
+        border: 0;
+        color: #051024;
+        font-weight: 700;
+      }
+      footer {
+        text-align: center;
+        padding: 40px;
+        color: #888;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div><strong>Task Manager App</strong></div>
+      <div><a href="index.html">← Kembali</a></div>
+    </header>
+
+    <section class="hero">
+      <h2>Task Manager — Produktivitas</h2>
+      <p style="color: #bbb">
+        Aplikasi manajemen tugas dengan drag & drop (mockup) dan status kolom.
+      </p>
+    </section>
+
+    <div class="container">
+      <div class="card" style="padding: 16px; margin-bottom: 16px">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+          "
+        >
+          <strong>Board Proyek</strong>
+          <div>Offline-ready • Sync Cloud</div>
+        </div>
+      </div>
+
+      <div class="board">
+        <div class="col">
+          <h4>To Do</h4>
+          <div class="task">Buat wireframe landing page</div>
+          <div class="task">Riset UX</div>
+        </div>
+        <div class="col">
+          <h4>In Progress</h4>
+          <div class="task">Develop modul auth</div>
+        </div>
+        <div class="col">
+          <h4>Done</h4>
+          <div class="task">Setup project repo</div>
+        </div>
+      </div>
+    </div>
+
+    <footer>© 2025 Task Manager — Arta Portfolio</footer>
+  </body>
+</html>

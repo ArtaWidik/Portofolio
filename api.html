@@ -1,0 +1,91 @@
+<!-- =============================================
+FILE: api.html
+============================================= -->
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Integrasi API — Project Detail</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial;
+        background: #0e0e0e;
+        color: #fff;
+      }
+      header {
+        padding: 18px;
+        background: #111;
+        display: flex;
+        justify-content: space-between;
+      }
+      .container {
+        max-width: 1000px;
+        margin: 20px auto;
+        padding: 0 20px;
+      }
+      .box {
+        background: #161616;
+        padding: 20px;
+        border-radius: 12px;
+      }
+      pre {
+        background: #0b0b0b;
+        padding: 12px;
+        border-radius: 8px;
+        overflow: auto;
+      }
+      footer {
+        text-align: center;
+        padding: 40px;
+        color: #888;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <a href="index.html" style="text-decoration: none; color: white"
+          ><h1>Integrasi API</h1></a
+        >
+      </div>
+    </header>
+
+    <div class="container">
+      <section style="padding: 30px 0">
+        <h2>Deskripsi</h2>
+        <div class="box">
+          <p>
+            Menghubungkan frontend ke layanan eksternal: pembayaran, notifikasi,
+            storage, dan autentikasi. Contoh di bawah menunjukkan pola fetch
+            sederhana.
+          </p>
+        </div>
+      </section>
+
+      <section style="padding: 30px 0">
+        <h3>Contoh Fetch</h3>
+        <div class="box">
+          <pre><code>fetch('/api/summary')
+  .then(res =&gt; res.json())
+  .then(data =&gt; console.log(data))
+  .catch(err =&gt; console.error(err))</code></pre>
+        </div>
+      </section>
+
+      <section style="padding: 30px 0">
+        <h3>Keamanan & Best Practice</h3>
+        <div class="box">
+          <ul>
+            <li>Gunakan HTTPS</li>
+            <li>Sembunyikan kunci rahasia di server</li>
+            <li>Rate limiting & caching</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <footer>© 2025 Integrasi API — Arta Portfolio</footer>
+  </body>
+</html>
